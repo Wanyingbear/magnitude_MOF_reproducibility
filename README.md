@@ -11,7 +11,7 @@ Reproduction files for *Multiscale geometric learning of metal–organic framewo
 
 ## Quick start
 
-Extract the ZIP and run these commands in the folder containing this README. Use Python 3.10 or newer. Install pymatgen only for CIF input and the CIF test.
+Clone this repository and run the following commands in the folder containing this README. Use Python 3.10 or newer. Install pymatgen only for CIF input and the CIF test.
 
 ```sh
 python -m pip install numpy scipy pandas scikit-learn threadpoolctl

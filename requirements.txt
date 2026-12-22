@@ -1,0 +1,8 @@
+# Tested environment (Python 3.13.9)
+numpy==2.3.5
+scipy==1.16.3
+pandas==2.3.3
+scikit-learn==1.7.2
+threadpoolctl==3.5.0
+# Optional: required only for CIF input and the CIF test
+pymatgen==2026.10.24
